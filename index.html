@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost and Found Registry</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Lost and Found Registry</h1>
+    <p>A Blockchain-Based Lost and Found System</p>
+</header>
+
+<main>
+    <div id="connectionStatus" class="connection">
+        Connecting to local blockchain...
+    </div>
+
+    <section class="form-section">
+        <h2>Report an Item</h2>
+
+        <form id="itemForm">
+            <input
+                type="text"
+                id="itemName"
+                placeholder="Enter item name"
+                required
+            >
+
+            <textarea
+                id="itemDescription"
+                placeholder="Enter item description"
+                required
+            ></textarea>
+
+            <select id="itemStatus" required>
+                <option value="">Select Status</option>
+                <option value="Lost">Lost</option>
+                <option value="Found">Found</option>
+            </select>
+
+            <button type="submit" id="submitButton">
+                Submit Item
+            </button>
+        </form>
+    </section>
+
+    <section class="items-section">
+        <h2>Reported Items</h2>
+        <div id="itemsList">
+            <p>Loading items...</p>
+        </div>
+    </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.13.5/dist/ethers.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
